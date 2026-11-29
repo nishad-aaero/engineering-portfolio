@@ -162,7 +162,7 @@ The 5 mm global mesh was selected as the finest successfully solved configuratio
 
 The following figure shows the final finite element mesh used for the 5 mm global mesh analysis.
 
-![Finite element mesh of the bracket](../Images/mesh_5mm.png)
+![Finite element mesh of the bracket](Images/mesh_5mm.png)
 
 **Figure 1.** Finite element mesh of the simplified landing gear attachment bracket.
 
@@ -181,7 +181,7 @@ The maximum total deformation obtained from the analysis was:
 
 The deformation result indicates a small displacement of the bracket under the applied 5000 N load.
 
-The deformation distribution was evaluated to understand the structural response of the bracket under the specified loading conditions.
+The deformation distribution was evaluated to understand the structural response of the bracket under the specified loading conditions.\
 
 ### 7.2 Equivalent von Mises Stress
 
@@ -210,13 +210,13 @@ This value is preliminary because the maximum stress was sensitive to mesh size.
 
 **Total Deformation**
 
-![Total deformation contour](../Images/total_deformation_5mm.png)
+![Total deformation contour](Images/total_deformation_5mm.png)
 
 **Figure 2.** Total deformation distribution obtained from the static structural analysis.
 
 **Equivalent von Mises Stress**
 
-![Equivalent von Mises stress contour](../Images/von_mises_stress_5mm.png)
+![Equivalent von Mises stress contour](Images/von_mises_stress_5mm.png)
 
 **Figure 3.** Equivalent von Mises stress distribution obtained from the static structural analysis.
 
