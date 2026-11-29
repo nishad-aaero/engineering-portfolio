@@ -165,6 +165,7 @@ The following figure shows the final finite element mesh used for the 5 mm globa
 ![Finite element mesh of the bracket](../Images/mesh_5mm.png)
 
 **Figure 1.** Finite element mesh of the simplified landing gear attachment bracket.
+
 # 7. Results and Discussion
 
 The static structural analysis was solved successfully using the 5 mm global mesh configuration.
