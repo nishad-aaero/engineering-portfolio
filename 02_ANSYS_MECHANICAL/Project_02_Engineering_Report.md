@@ -158,6 +158,15 @@ A finer mesh can improve the representation of geometric details and stress grad
 
 The 5 mm global mesh was selected as the finest successfully solved configuration in this study. The mesh sensitivity of the stress results is discussed separately in Section 8.
 
+### 6.4 Mesh Visualization
+
+The following figure shows the final finite element mesh used for the 5 mm global mesh analysis.
+
+![Finite element mesh of the bracket](../Images/mesh_5mm.png)
+
+**Figure 1.** Finite element mesh of the simplified landing gear attachment bracket.
+
+
 # 7. Results and Discussion
 
 The static structural analysis was solved successfully using the 5 mm global mesh configuration.
@@ -195,6 +204,22 @@ SF = 280 / 84.194
 **SF ≈ 3.33**
 
 This value is preliminary because the maximum stress was sensitive to mesh size. It should not be treated as a validated design safety factor.
+
+
+### 7.4 Simulation Result Visualizations
+
+**Total Deformation**
+
+![Total deformation contour](../Images/total_deformation_5mm.png)
+
+**Figure 2.** Total deformation distribution obtained from the static structural analysis.
+
+**Equivalent von Mises Stress**
+
+![Equivalent von Mises stress contour](../Images/von_mises_stress_5mm.png)
+
+**Figure 3.** Equivalent von Mises stress distribution obtained from the static structural analysis.
+
 
 # 8. Mesh Sensitivity Study
 
